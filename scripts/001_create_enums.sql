@@ -1,0 +1,6 @@
+-- Create ENUMs for the robotics tournament system
+CREATE TYPE user_role AS ENUM ('ADMIN', 'JUDGE', 'READER');
+CREATE TYPE tournament_status AS ENUM ('DRAFT', 'ACTIVE', 'COMPLETED', 'CANCELLED');
+CREATE TYPE evaluation_status AS ENUM ('PENDING', 'IN_PROGRESS', 'COMPLETED', 'CANCELLED');
+CREATE TYPE evaluation_area AS ENUM ('PROGRAMMING', 'IDENTITY', 'RESEARCH', 'FIELD');
+CREATE TYPE team_category AS ENUM ('ELEMENTARY', 'MIDDLE_SCHOOL', 'HIGH_SCHOOL');
